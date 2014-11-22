@@ -1,1 +1,0 @@
-MySQL Installlation (Linux)
