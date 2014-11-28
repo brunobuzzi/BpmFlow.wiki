@@ -10,4 +10,4 @@
 
 [Orbeon Installation (Linux)](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Orbeon-Installation-(Linux))
 
-[MySQL Installlation (Linux)](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/MySQL-Installation-(Linux))
+[MySQL Installation (Linux)](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/MySQL-Installation-(Linux))
