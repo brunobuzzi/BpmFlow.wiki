@@ -1,2 +1,1 @@
-What is Orbeon Bridge for GemStone/S ?
-***
+Orbeon« Bridge for GemStone/S
