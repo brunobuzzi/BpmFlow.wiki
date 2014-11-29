@@ -7,7 +7,7 @@ The two main goals of **Orbeon Bridge** is to have a representation of **Orbeon 
 
 **Orbeon Bridge packages** have the following functionalities:
 * Import Orbeon Form Definitions from MySQL DB (extensible to others db).
-   - It Creates from the XML Form Definition an object representation of the Form Definition.
+   - It creates from the XML Form Definition an object representation of the Form Definition.
 * Import Orbeon Form Instances from MySQL DB (extensible to others db).
    - It creates from the XML Form Instance an object representation of the Form Instance.
 * Process Orbeon Forms in XML format after being POST by the user.
