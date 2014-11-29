@@ -7,9 +7,9 @@ The two main goals of **Orbeon Bridge** is to have a representation of **Orbeon 
 
 **Orbeon Bridge packages** have the following functionalities:
 * Import Orbeon Form Definitions from MySQL DB (extensible to others db).
-   - Create from the XML an object representation of the form definition.
+   - It Creates from the XML Form Definition an object representation of the Form Definition.
 * Import Orbeon Form Instances from MySQL DB (extensible to others db).
-   - Create from the XML an object representation of the form instance.
+   - It creates from the XML Form Instance an object representation of the Form Instance.
 * Process Orbeon Forms in XML format after being POST by the user.
    - Orbeon do a POST to a REST services and it is processed and added to GemStone/S object base.
 * Synchronization between Orbeon MySQL Database and GemStone/S Object Database.
