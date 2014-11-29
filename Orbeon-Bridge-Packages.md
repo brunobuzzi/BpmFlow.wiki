@@ -3,3 +3,4 @@
 * OrbeonFormProcess
 * OrbeonFormProcessWeb
 * OrbeonFormProcessWebBackoffice
+* OrbeonRestServices
