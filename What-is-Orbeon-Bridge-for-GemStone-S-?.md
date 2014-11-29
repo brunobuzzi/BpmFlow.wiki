@@ -14,7 +14,7 @@ The two main goals of **Orbeon Bridge** is to have a representation of **Orbeon 
    - Orbeon do a POST to a REST services and it is processed and added to GemStone/S object base.
 * Synchronization between Orbeon MySQL Database and GemStone/S Object Database.
 
-Orbeon Bridge Workflow packages have the following functionalities:
+**Orbeon Bridge Workflow packages** have the following functionalities:
 * Create Process Definition. A collection of transitions.
 * Each Transition has an Start Form and End Form.
 * Each form is an Orbeon Form.
