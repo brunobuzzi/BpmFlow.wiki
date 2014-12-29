@@ -26,3 +26,4 @@ The two main goals of **Orbeon Bridge** is to have a representation of **Orbeon 
    - Expected Results
 * Display Orbeon in a IFrame or in a different page (configurable by user).
 * Backoffice and Frontoffice web applications.
+* Import Orbeon Form Process from a [Bizagi](http://www.bizagi.com/en/bpm-suite/bpm-products/modeler) XPDL file.
