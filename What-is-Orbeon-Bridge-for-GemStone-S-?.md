@@ -3,7 +3,7 @@
 A classic **Java Application** with a Relational Database **RDBMS** interact with **GemStone/S Object Server** a pure object world **OODBMS**.
 
 Each project (or **Bridge**) add some extra functionallity to GemStone/S application.
-
+**Current Projects and Bridges**
 **Orbeon** - (basic bridge):
 * Import Orbeon Form Definitions from MySQL DB (extensible to others db).
    - It creates from the XML Form Definition an object representation of the Form Definition.
