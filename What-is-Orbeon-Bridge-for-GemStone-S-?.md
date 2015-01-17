@@ -15,7 +15,7 @@ Each project (or **Bridge**) add some extra functionallity to GemStone/S applica
    - Orbeon do a POST to a REST services and it is processed and added to GemStone/S object base.
 * Synchronization between Orbeon MySQL Database and GemStone/S Object Database.
 
-**Orbeon Workflow ** (workflow bridge):
+**Orbeon Workflow** - (workflow bridge):
 * Create Process Definition. A collection of transitions.
 * Each Transition has an Start Form and End Form.
 * Each form is an Orbeon Form.
@@ -28,7 +28,7 @@ Each project (or **Bridge**) add some extra functionallity to GemStone/S applica
 * Display Orbeon in a IFrame or in a different page (configurable by user).
 * Backoffice and Frontoffice web applications.
 
-**Orbeon Bizagi ** (designer bridge):
+**Orbeon Bizagi** - (designer bridge):
 - Import Orbeon Form Process from a [Bizagi](http://www.bizagi.com/en/bpm-suite/bpm-products/modeler) XPDL file.
 - Import only main process.
 - Subprocess support (comming soon).
