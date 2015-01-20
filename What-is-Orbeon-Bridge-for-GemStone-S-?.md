@@ -29,6 +29,5 @@ Each project (or **Bridge**) add some extra functionallity to GemStone/S applica
 * Backoffice and Frontoffice web applications.
 
 **Orbeon Bizagi** - (designer bridge):
-- Import Orbeon Form Process from a [Bizagi](http://www.bizagi.com/en/bpm-suite/bpm-products/modeler) XPDL file.
-- Import only main process.
-- Subprocess support (comming soon).
+* Import Orbeon Form Process from a [Bizagi](http://www.bizagi.com/en/bpm-suite/bpm-products/modeler) XPDL file.
+* _**(New)**_ Subprocess support. Now a Process can have N subprocesses of M levels.
