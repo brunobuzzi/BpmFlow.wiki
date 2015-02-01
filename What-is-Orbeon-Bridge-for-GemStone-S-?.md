@@ -1,4 +1,4 @@
-[**Orbeon®**](http://www.orbeon.com) **Bridge** for [**GemStone/S®**](http://www.gemtalksystems.com) is an abstract name given to different **projects** (bridges) basen on **Orbeon**. Each **Project** is a group of **GemStone/S packages** that can interact with **Orbeon Forms**.
+[**Orbeon®**](http://www.orbeon.com) **Bridge** for [**GemStone/S®**](http://www.gemtalksystems.com) is an abstract name given to different **projects** (bridges) based on **Orbeon**. Each **Project** is a group of **GemStone/S packages** that can interact with **Orbeon Forms**.
 
 A classic **Java Application** with a Relational Database **RDBMS** interact with **GemStone/S Object Server** a pure object world **OODBMS**.
 
