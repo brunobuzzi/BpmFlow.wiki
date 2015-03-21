@@ -4,7 +4,7 @@
 
 Each project (or **Bridge**) add some extra functionallity to GemStone/S application.
 
-**Current Projects or Bridges**
+**Current GemStone/S Packages**
 
 **Orbeon** - (basic bridge):
 * Import Orbeon Form Definitions from MySQL DB (extensible to others db).
