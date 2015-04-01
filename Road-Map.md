@@ -4,6 +4,6 @@
 * Add support for Add-Hoc Processes
 * Add support for "File Entity" (administrative file, court file, ...) instead of Processes
 
-* Support for Orbeon with JBoss
-* Support for Orbeon with Postgres
-* Support for Orbeon with Oracle
+* Add support for Orbeon with JBoss
+* Add support for Orbeon with Postgres
+* Add support for Orbeon with Oracle
