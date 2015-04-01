@@ -6,3 +6,4 @@
 
 * Support for Orbeon with JBoss
 * Support for Orbeon with Postgres
+* Support for Orbeon with Oracle
