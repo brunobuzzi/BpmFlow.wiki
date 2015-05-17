@@ -8,10 +8,6 @@
 
 [How does GemStone/S interchange information with Orbeon Forms (a Java Application) ?](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/How-does-GemStone-S-interchange-information-with-Orbeon-Forms-(a-Java-Application)-%3F)
 
-[GemStone/S Installation (Linux)](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/GemStone-S-Installation-(Linux))
-
-[Orbeon Installation (Linux)](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Orbeon-Installation-(Linux))
-
-[MySQL Installation (Linux)](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/MySQL-Installation-(Linux))
+[System Installation] (https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/System-Installation)
 
 [Road MAP](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Road-Map)
