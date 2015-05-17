@@ -4,7 +4,7 @@
 
 [Orbeon Bridge Packages](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Orbeon-Bridge-Packages)
 
-Models and Diagrams[https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Models-and-Diagrams](Models and Diagrams)
+[Models and Diagrams](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Models-and-Diagrams)
 
 [How does GemStone/S interchange information with Orbeon Forms (a Java Application) ?](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/How-does-GemStone-S-interchange-information-with-Orbeon-Forms-(a-Java-Application)-%3F)
 
