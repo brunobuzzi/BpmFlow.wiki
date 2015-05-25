@@ -3,12 +3,15 @@ How does GemStone/S interchange information with Orbeon Forms (a Java Applicatio
 ![Integration diagram](https://processmetamodel.files.wordpress.com/2015/05/integration.jpg)
 
 ## From GemStone/S to Orbeon
-Usually a web user is logged in Orbeon Form Process (the BPM application) an from there an Orbeon Form is called. Each Orbeon Form represent a task inside the BPM (Orbeon Form Process which is a GemStone Smalltalk Seaside application). The communication process is the following:
+Usually a web user is logged in Orbeon Form Process (the BPM application) an from there an Orbeon Form is called. Each Orbeon Form represent a task inside the BPM (Orbeon Form Process which is a GemStone Smalltalk Seaside application). The communication process is the following (blue dotted lines in the picture above):
 
 1. The user click inside the BPM to perform a task.
-2. The GemStone/S application generate a GUI and associate a XML (which contain user data -roles and so on-) with this GUID.
-3. The GemStone/S application the redirect the request to the corresponding Orbeon Form passing the GUID as parameter in the URL.
-
+2. The GemStone/S application generate a GUI and associate a XML (which contain user data -roles and so on-) with this GUID (this GUID is called token).
+3. The GemStone/S application the redirect the request to the corresponding Orbeon Form passing the GUID as parameter in the URL {redirect(token) in the picture}.
+4. The Orbeon Form take the token (GUID) from the url and call a "Security Service" that is hosted by the BPM (GemStone/S application) {callSecurityService(token)} in the picture.
+5. The GemStone/S application register the call and check if there are any GUID waiting in the GUID dictionary (like a HashTable) {regeisterToken} in the picture.
+6. If there is GUID waiting then the Service answer the associated XML and remove this entry from the GUID dictionary (can no be used anymore). If there is not a GUID then answer an empty XML {securityResult(xml)}.
+7. The Orbeon Form application take the result from the Service and display the XML in the form {securityResult(xml)}. If the XML is empty then the form will not display anything.
 
 ## From Orbeon to GemStone/S
 
