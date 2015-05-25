@@ -2,6 +2,8 @@
 How does GemStone/S interchange information with Orbeon Forms (a Java Application) ?
 ![Integration diagram](https://processmetamodel.files.wordpress.com/2015/05/integration.jpg)
 
+## Mandatory components in Orbeon for the Integration
+
 ## From GemStone/S to Orbeon
 Usually a web user is logged in Orbeon Form Process (the BPM application) an from there an Orbeon Form is called. Each Orbeon Form represent a task inside the BPM (Orbeon Form Process which is a GemStone Smalltalk Seaside application). The communication process is the following (blue dotted lines in the picture above):
 
