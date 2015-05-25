@@ -3,6 +3,19 @@ How does GemStone/S interchange information with Orbeon Forms (a Java Applicatio
 ![Integration diagram](https://processmetamodel.files.wordpress.com/2015/05/integration.jpg)
 
 ## Mandatory components in Orbeon
+In order to integrate GemStone/S with Orbeon Form there are some **mandatory fields/component** that each Form **must **have:
+Internal Section:
+* Component named "k" - used by GemStone/S application to identify the continuation.
+* Component named "s" - used by GemStone/S application to identify the session.
+* Component named "oop" - used by GemStone/S application to identify the interaction object.
+* Component named "uuid" - security token to identify the request.
+
+User Section:
+* Component named "username" - to show the GemStone/S app user
+* Component named "rol" - to show the roles of the GemStone/S user
+* Component named "formId"  - to show the form id of the form
+
+![Mandatory Components](https://processmetamodel.files.wordpress.com/2015/05/orbeon-internal.jpg)
 
 ## From GemStone/S to Orbeon
 Usually a web user is logged in Orbeon Form Process (the BPM application) an from there an Orbeon Form is called. Each Orbeon Form represent a task inside the BPM (Orbeon Form Process which is a GemStone Smalltalk Seaside application). The communication process is the following (blue dotted lines in the picture above):
