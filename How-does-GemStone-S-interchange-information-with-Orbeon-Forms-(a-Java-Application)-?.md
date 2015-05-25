@@ -33,8 +33,10 @@ To configure the interaction you have to do the following in Orbeon Forms:
 
 1- Add a service to call:
 ![Configuration of Security Service](https://processmetamodel.files.wordpress.com/2015/05/security-01.jpg)
+
 2- Add an action to show the result of the service:
 ![Configuration of Security Action](https://processmetamodel.files.wordpress.com/2015/05/security-02.jpg)
+
 3- Configure Sections to show data only when the service result is NOT empty:
 ![Configuration of Section Security](https://processmetamodel.files.wordpress.com/2015/05/security-03.jpg)
 
