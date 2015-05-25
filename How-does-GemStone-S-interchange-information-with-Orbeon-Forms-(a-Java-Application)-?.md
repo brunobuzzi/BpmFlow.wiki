@@ -3,7 +3,7 @@ How does GemStone/S interchange information with Orbeon Forms (a Java Applicatio
 ![Integration diagram](https://processmetamodel.files.wordpress.com/2015/05/integration.jpg)
 
 ## Mandatory components in Orbeon
-In order to integrate GemStone/S with Orbeon Form there are some **mandatory fields/component** that each Form **must **have:
+In order to integrate GemStone/S with Orbeon Form there are some **mandatory fields/component** that each Form **must** have:
 
 **Internal Section:**
 * Component named "k" - used by GemStone/S application to identify the continuation.
