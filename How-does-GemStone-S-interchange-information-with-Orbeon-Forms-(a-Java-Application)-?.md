@@ -41,4 +41,14 @@ To configure the interaction you have to do the following in Orbeon Forms:
 ![Configuration of Section Security](https://processmetamodel.files.wordpress.com/2015/05/security-03.jpg)
 
 ## From Orbeon to GemStone/S
+After the web user is inside Orbeon he proceed to fill the form. Once the user finalize this task click on button "Send" in the Form:
+1. The web user click "Send" in the Orbeon Form.
+2. The Orbeon Form is saved.
+3. Orbeon call a GemStone/S Restful service and wait the answer.
+4. The GemStone/S application take the XML of the form and process it.
+5. The GemStone/S Restful service answer a HTML code which is a redirect to it self (where the user previously called Orbeon).
+6. Orbeon takes the html (of the restful service) and load it in the user web browser.
+7. The user is redirected to GemStone/S application again.
 
+To configure this you have to add the following lines to Orbeon file "properties-local.xml":
+![Properties local configuration](https://processmetamodel.files.wordpress.com/2015/05/prop-local-config.jpg)
