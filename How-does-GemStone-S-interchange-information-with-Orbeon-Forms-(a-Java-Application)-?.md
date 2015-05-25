@@ -42,6 +42,7 @@ To configure the interaction you have to do the following in Orbeon Forms:
 
 ## From Orbeon to GemStone/S
 After the web user is inside Orbeon he proceed to fill the form. Once the user finalize this task click on button "Send" in the Form:
+
 1. The web user click "Send" in the Orbeon Form.
 2. The Orbeon Form is saved.
 3. Orbeon call a GemStone/S Restful service and wait the answer.
