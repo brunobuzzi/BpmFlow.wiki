@@ -7,3 +7,6 @@
 * Add support for Orbeon with JBoss (now support only Tomcat)
 * Add support for Orbeon with Postgres (now support only MySQL)
 * Add support for Orbeon with Oracle
+
+**Note:**
+Orbeon does support JBoss, Postgres and Oracle. But the BPM (GemStone/S) application now only works with Tomcat and MySQL.
