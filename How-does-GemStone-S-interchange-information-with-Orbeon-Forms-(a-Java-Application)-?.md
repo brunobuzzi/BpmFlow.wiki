@@ -4,13 +4,14 @@ How does GemStone/S interchange information with Orbeon Forms (a Java Applicatio
 
 ## Mandatory components in Orbeon
 In order to integrate GemStone/S with Orbeon Form there are some **mandatory fields/component** that each Form **must **have:
-Internal Section:
+
+**Internal Section:**
 * Component named "k" - used by GemStone/S application to identify the continuation.
 * Component named "s" - used by GemStone/S application to identify the session.
 * Component named "oop" - used by GemStone/S application to identify the interaction object.
 * Component named "uuid" - security token to identify the request.
 
-User Section:
+**User Section:**
 * Component named "username" - to show the GemStone/S app user
 * Component named "rol" - to show the roles of the GemStone/S user
 * Component named "formId"  - to show the form id of the form
