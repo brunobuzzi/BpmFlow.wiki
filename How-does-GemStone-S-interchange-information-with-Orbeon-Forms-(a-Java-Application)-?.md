@@ -31,11 +31,11 @@ Usually a web user is logged in Orbeon Form Process (the BPM application) an fro
 
 To configure the interaction you have to do the following in Orbeon Forms:
 
-Add a service to call:
+1- Add a service to call:
 ![Configuration of Security Service](https://processmetamodel.files.wordpress.com/2015/05/security-01.jpg)
-Add an action to show the result of the service:
+2- Add an action to show the result of the service:
 ![Configuration of Security Action](https://processmetamodel.files.wordpress.com/2015/05/security-02.jpg)
-Configure Sections to show data only when the service result is NOT empty:
+3- Configure Sections to show data only when the service result is NOT empty:
 ![Configuration of Section Security](https://processmetamodel.files.wordpress.com/2015/05/security-03.jpg)
 
 ## From Orbeon to GemStone/S
