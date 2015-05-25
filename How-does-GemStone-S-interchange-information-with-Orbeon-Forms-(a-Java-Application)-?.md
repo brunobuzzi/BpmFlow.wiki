@@ -31,6 +31,6 @@ Usually a web user is logged in Orbeon Form Process (the BPM application) an fro
 
 ![Configuration of Security Service](https://processmetamodel.files.wordpress.com/2015/05/security-01.jpg)
 ![Configuration of Security Action](https://processmetamodel.files.wordpress.com/2015/05/security-02.jpg)
-![Configuration of Section Security](https://processmetamodel.files.wordpress.com/2015/05/security-02.jpg)
+![Configuration of Section Security](https://processmetamodel.files.wordpress.com/2015/05/security-03.jpg)
 ## From Orbeon to GemStone/S
 
