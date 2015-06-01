@@ -22,7 +22,7 @@ In order to integrate GemStone/S with Orbeon Form there are some **mandatory fie
 Usually a web user is logged in Orbeon Form Process (the BPM application) an from there an Orbeon Form is called. Each Orbeon Form represent a task inside the BPM (Orbeon Form Process which is a GemStone Smalltalk Seaside application). The communication process is the following (blue dotted lines in the picture above):
 
 1. The user click inside the BPM to perform a task.
-2. The GemStone/S application generate a GUI and associate a XML (which contain user data -roles and so on-) with this GUID (this GUID is called token).
+2. The GemStone/S application generate a GUID and associate a XML (which contain user data -roles and so on-) with this GUID (this GUID is called token).
 3. The GemStone/S application then redirect the request to the corresponding Orbeon Form passing the GUID as parameter in the URL {redirect(token) in the picture}.
 4. The Orbeon Form take the token (GUID) from the url and call a "Security Service" that is hosted by the BPM (GemStone/S application) {callSecurityService(token) in the picture}.
 5. The GemStone/S application register the call and check if there is any GUID waiting in the Token dictionary (like a HashTable) {registerToken in the picture}.
