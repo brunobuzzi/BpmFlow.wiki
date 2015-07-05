@@ -2,4 +2,4 @@
 
 [Logical view](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Sequence-Integration-Diagrams)
 
-[Development view](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Packages-Prerequisites)
+[Development view](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Packages-Interactions-and-Prerequisites)
