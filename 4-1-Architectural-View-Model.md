@@ -1,3 +1,5 @@
 #4+1 Architectural View Model
 
-[Packages Prerequisites](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Packages-Prerequisites)
+[Logical view](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Sequence-Integration-Diagrams)
+
+[Development view](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Packages-Prerequisites)
