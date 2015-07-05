@@ -4,9 +4,9 @@
 * Add support for Add-Hoc Processes (now a process must be defined)
 * Add support for "File Entity" (administrative file, court file, ...) instead of Processes
 
-* Add support for Orbeon with JBoss (now support only Tomcat)
-* Add support for Orbeon with Postgres (now support only MySQL)
-* Add support for Orbeon with Oracle
+* Add support for Orbeon running with JBoss (now support only Tomcat)
+* Add support for Orbeon running with Postgres (now support only MySQL)
+* Add support for Orbeon running with Oracle
 
 **Note:**
 Orbeon does support JBoss, Postgres and Oracle. But the BPM (GemStone/S) application now only works with Tomcat and MySQL.
