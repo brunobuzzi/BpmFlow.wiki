@@ -1,7 +1,6 @@
 # Models and Diagrams
 
-## Form Meta Model
-![Representational Meta Model](https://processmetamodel.files.wordpress.com/2015/05/form-internal.jpg)
+[Informal Form Meta Model](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Informal-Form-Meta-Model)
 
 ## Process Meta Model
 ![Process Meta Model - 1](https://processmetamodel.files.wordpress.com/2015/05/process-meta-model.jpg)
