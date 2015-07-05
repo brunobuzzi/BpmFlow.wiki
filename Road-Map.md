@@ -9,4 +9,4 @@
 * Add support for Orbeon running with Oracle
 
 **Note:**
-Orbeon does support JBoss, Postgres and Oracle. But the BPM (GemStone/S) application now only works with Tomcat and MySQL.
+Orbeon **_does support_** JBoss, Postgres and Oracle. But the BPM (GemStone/S) application now only works with Tomcat and MySQL.
