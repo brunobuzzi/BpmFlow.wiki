@@ -1,5 +1,5 @@
 Forms Meta Model
-![Forms Meta Model](https://processmetamodel.files.wordpress.com/2015/07/orbeon-model5.jpg)
+![Forms Meta Model](https://processmetamodel.files.wordpress.com/2015/07/orbeon2.png)
 
 Process Meta Model
 ![Process Meta Model](https://processmetamodel.files.wordpress.com/2015/07/orbeonprocess-model5.png)
