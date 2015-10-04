@@ -54,5 +54,16 @@ After the web user is inside Orbeon he proceed to fill the form. Once the user f
 6. Orbeon takes the html (of the restful service) and load it in the user web browser.
 7. The user is redirected to GemStone/S application again.
 
-To configure this you have to add the following lines to Orbeon file "properties-local.xml":
-![Properties local configuration](https://processmetamodel.files.wordpress.com/2015/05/prop-local-config.jpg)
+To configure this you have to add the following lines to Orbeon file "properties-local.xml":<br>
+Close Form button in Orbeon to redirect to Seaside:
+```xml
+<property as="xs:string" name="oxf.fr.detail.close.uri.*.*" value="http://ipAddress:port/orbeonProcess?_s={//s}&amp;_k={//k}"/>
+```
+Orbeon Send button will send the XML of the form to GemStone and GemStone will answer a HTML code with a redirect to the Seaside application. Orbeon will inject the HTML code (redirect) into user browser:
+```xml
+<property as="xs:string" name="oxf.fr.detail.process.send.ue.*" value="
+require-valid
+then save-final
+then send(replace = &quot;all&quot;, uri = &quot;http://ipAddress:port/orbeon-gemstone-api/processform&quot;)
+recover navigate(&quot;/failure&quot;)"/> 
+```
