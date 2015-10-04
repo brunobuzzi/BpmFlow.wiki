@@ -27,9 +27,10 @@ This is package is a Meta Model of Workflows of Forms. It's a Meta Model to Defi
 This package is a Seaside Web Application that run the GUI of the workflow with Form Process Definitions.
 
 ### OrbeonFormProcessBackofficeWeb
-
-### OrbeonRestServices
+This package is a Seaside Web Application that run the GUI of the backoffice workflow.
 
 ### OrbeonBizagi
+Import Processes Definitions from Bizagi Modeler. Each Bizagi Task is an Orbeon Form. 
 
 ### OrbeonLDAP
+Authenticate users using a LDAP server instead of the local users in GemStone.
