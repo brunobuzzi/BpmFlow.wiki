@@ -11,7 +11,8 @@ In order to integrate GemStone/S with Orbeon Form there are some **mandatory fie
 **Internal Section:**
 * Component named "k" - used by GemStone/S application to identify the continuation.
 * Component named "s" - used by GemStone/S application to identify the session.
-* Component named "oop" - used by GemStone/S application to identify the interaction object.
+* Component named "oop" - used by GemStone/S application to identify the interaction object (transition).
+* Component named "oop2" - used by GemStone/S application to identify the interaction object2 (assingment).
 * Component named "uuid" - security token to identify the request.
 
 **User Section:**
