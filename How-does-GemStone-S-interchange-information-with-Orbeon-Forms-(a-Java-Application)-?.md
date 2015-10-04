@@ -3,7 +3,7 @@ See also
 [Sequences Diagrams](https://github.com/brunobuzzi/OrbeonBridgeForGemStone/wiki/Sequence-Integration-Diagrams)
 
 How does GemStone/S interchange information with Orbeon Forms (a Java Application) ?
-![Integration diagram](https://processmetamodel.files.wordpress.com/2015/05/integration.jpg)
+![Integration diagram](https://processmetamodel.files.wordpress.com/2015/05/gemstone-orbeon-integration.jpg)
 
 ## Mandatory components in Orbeon
 In order to integrate GemStone/S with Orbeon Form there are some **mandatory fields/component** that each Form **must** have:
