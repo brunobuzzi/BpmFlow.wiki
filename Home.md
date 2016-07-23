@@ -1,4 +1,3 @@
-**Welcome to the OrbeonBridgeForGemStone wiki!**
 **This wiki is deprecated **(not removed for historical reasons). Go to the new official documentation site:
 [BPM Documentation](https://brunobuzzi.gitbooks.io/bpm-using-orbeon-and-gemstone-s/content/)
 <br><br><br><hr>
